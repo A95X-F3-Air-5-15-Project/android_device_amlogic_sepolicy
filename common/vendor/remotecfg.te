@@ -5,7 +5,9 @@ init_daemon_domain(remotecfg)
 
 r_dir_file(remotecfg, vendor_remotecfg_data_file)
 
-allow remotecfg input_device:chr_file { read write open ioctl };
+# /dev/amremote is the raw IR code node, not an evdev node: typing it as
+# input_device would hand this daemon every /dev/input/event* device as well
+allow remotecfg amremote_device:chr_file rw_file_perms;
 
 allow remotecfg sysfs_remote:dir search;
 allow remotecfg sysfs_remote:file rw_file_perms;
