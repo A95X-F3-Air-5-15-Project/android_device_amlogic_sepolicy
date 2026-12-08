@@ -43,7 +43,7 @@ vendor.sys.led_control              u:object_r:vendor_led_prop:s0
 
 ro.vendor.opa.device_model_id      u:object_r:vendor_opa_prop:s0
 
-persist.vendor.libbt_vendor             u:object_r:vendor_platform_prop:s0
+persist.vendor.libbt_vendor             u:object_r:vendor_bluetooth_prop:s0
 persist.vendor.sc.log.level             u:object_r:vendor_platform_prop:s0
 persist.vendor.sys.aipq.info            u:object_r:vendor_platform_prop:s0
 persist.vendor.sys.daylight.saving      u:object_r:vendor_platform_prop:s0
